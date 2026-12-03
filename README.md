@@ -1,4 +1,4 @@
-# Design-and-Implementation-of-a-Water-Level-Indicator-Using-STM32
+# Experiment: Design and Implementation of a Water Level Indicator Using STM32
 
 ## Aim
 
@@ -82,7 +82,6 @@ The water-level information is displayed on the **Wokwi Serial Monitor** using U
 
 ---
 
-
 ## Water Level Classification
 
 | Water Level | Percentage | Indication |
@@ -114,7 +113,9 @@ The water-level information is displayed on the **Wokwi Serial Monitor** using U
 ---
 
 ## Program
-``````#include "main.h"
+```
+
+#include "main.h"
 
 /* Relay and water level sensor pins Change these according to your STM32 board */
 
@@ -157,9 +158,7 @@ while (1)
 
     HAL_Delay(100);
 }
-}
-````````
-
+```
 
 ## Circuit Connections
 
@@ -222,7 +221,7 @@ GND  ---| GND                |
 ---
 
 ## Expected Output
-<img width="912" height="749" alt="image" src="https://github.com/user-attachments/assets/e1b0d2d7-9c92-4628-b0af-79b3e9e4399f" />
+<img width="912" height="749" alt="image" src="https://github.com/user-attachments/assets/2e1d9ff0-b0c2-4b9e-ad92-4ba430cd2bd4" />
 
 
 ### Low Water Level
@@ -272,5 +271,7 @@ The ADC value, percentage, and water-level status are transmitted through **USAR
 ---
 
 ## Result
+
+Thus, the Water Level Indicator using STM32 Nucleo-L031K6 was designed and implemented successfully. The water level was measured using the ADC and displayed as LOW, MEDIUM, or HIGH on the Wokwi Serial Monitor.
 
 Thus, the **Water Level Indicator using STM32 Nucleo-L031K6** was designed and implemented successfully. The water level was measured using the ADC and displayed as **LOW, MEDIUM, or HIGH** on the Wokwi Serial Monitor.
